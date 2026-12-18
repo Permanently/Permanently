@@ -20,8 +20,8 @@ outside of that, i live in a homelab that's grown well beyond reasonable, but wh
 
 ### recent activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/zalo/chiaki-ng/pull/1) in [zalo/chiaki-ng](https://github.com/zalo/chiaki-ng)
-2. 🗣 Commented on [#8986](https://github.com/ShareX/ShareX/issues/8986#issuecomment-6729207113) in [ShareX/ShareX](https://github.com/ShareX/ShareX)
-3. 🗣 Commented on [#8986](https://github.com/ShareX/ShareX/issues/8986#issuecomment-6712512982) in [ShareX/ShareX](https://github.com/ShareX/ShareX)
-4. 🗣 Commented on [#367](https://github.com/reisxd/TizenTubeCobalt/issues/367#issuecomment-6446080749) in [reisxd/TizenTubeCobalt](https://github.com/reisxd/TizenTubeCobalt)
+1. 🗣 Commented on [#12920](https://github.com/hagezi/dns-blocklists/issues/12920#issuecomment-7845352605) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
+2. ℹ️ Assigned issue [#12920](https://github.com/hagezi/dns-blocklists/issues/12920) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
+3. ℹ️ Labeled issue [#12920](https://github.com/hagezi/dns-blocklists/issues/12920) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
+4. ❗ Opened issue [#12920](https://github.com/hagezi/dns-blocklists/issues/12920) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
 <!--END_SECTION:activity-->
